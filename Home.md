@@ -1,5 +1,5 @@
 # Nombre del proyecto: cerveza-hub2 
-* grupo 2 (anteriormente)
+* Grupo 2 (anteriormente)
 * Curso escolar: 2025/2026
 * Asignatura: Evolución y gestión de la configuración
 
@@ -15,11 +15,8 @@
 | [Valladolid Ortíz, Esther Rocío](https://github.com/EstherRocio012) | [10] |
 
 ## Enlaces de interés:
-* [repositorio de código](https://github.com/EGC-1/cerveza-hub-2.git) 
-* [sistema desplegado](https://loquesea.com.es) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
-* [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
+* [Repositorio de código](https://github.com/EGC-1/cerveza-hub-2.git) 
+* [Sistema desplegado](https://cerveza-hub-2-trunk-deploy.onrender.com/)
 
 ## Enlace a la documentación
 
