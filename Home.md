@@ -1,5 +1,5 @@
 # Nombre del proyecto: cerveza-hub2 
-* grupo 2 (previo)
+* grupo 2 (anteriormente)
 * Curso escolar: 2025/2026
 * Asignatura: Evolución y gestión de la configuración
 
