@@ -10,10 +10,10 @@ El presente documento constituye la memoria técnica y de gestión del proyecto 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item| Dificultad
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |  ------------- | 
 [Fernández Casillas, Lidia Ning](https://github.com/lidiafc8) | 63 | 54 | 3136 | 20 | 19 | WI 105 Add download counter | L |
-[González Páez, Paula Rosa](https://github.com/paugonpae67) | 26 | 22 | 4034 | 14 | 19 | WI 99 Create filter comunities | M |
+[González Páez, Paula Rosa](https://github.com/paugonpae67) | 56 | 22 | 4034 | 14 | 19 | WI 99 Create filter comunities | M |
 [Parra Moreno, Iratxe](https://github.com/Kmg3709) | 59 | 21 | 1894 | 25 | 11 | WI 82 recoger password | L |
 [Partal García, Fernando](https://github.com/Fernando-Partal) | 56 | 42 |2128 | 15 | 10 | WI 75 Select dataset backup | H |
-[Quintana Farnández, María Auxiliadora](https://github.com/mery16q) | 35 | 28 | 1744 | 24 | 16 | WI 77 Admin roles  | M |
+[Quintana Farnández, María Auxiliadora](https://github.com/mery16q) | 55 | 28 | 1744 | 24 | 16 | WI 77 Admin roles  | M |
 [Valladolid Ortíz, Esther Rocío](https://github.com/EstherRocio012) | 56 | 37 | 1856 | 24 | 9 | WI 91 Active sessions management| H |
 **TOTAL** | 352  | 204 | 14792 | 122 | 79 | 105, 99, 82, 75, 77, 91  | H (2)/M(2)/L(2) |
 
